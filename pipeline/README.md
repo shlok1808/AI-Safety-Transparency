@@ -1,6 +1,6 @@
 # What Do Frontier AI Labs Report About AI Risk?
 
-DS 320 term project, implementation submission (December 6, 2026)
+DS 320 term project, final version (December 2026)
 
 Team: Shlok Channawar, Adam Kungl, Adam Ul Haque Sayed, Michael McCarey, Michael Shepherd, Nihal Ravindra, Victor Deni
 
@@ -110,8 +110,6 @@ models. Search and the findings use every report. The list was last updated on D
 
 ## What we found so far
 
-These are preliminary results.
-
 - **Labeling works better combined.** We tested the labelers on MIT's example risks, where we know the right answer.
   The combined labeler scored 0.534 (macro-F1, where 1.0 is perfect and random guessing is about 0.04). The best
   single method scored 0.496.
@@ -151,11 +149,12 @@ These are preliminary results.
 - **The LLM labeler hasn't run.** We wrote a fourth labeling method that uses a language model
   (`src/llm_labeler.py`), but haven't run it yet because it needs an API key.
 - **No hand-checked passages yet.** Our accuracy numbers come from MIT's examples, not from the reports
-  themselves. For the final report we'll check a sample of report passages by hand.
-- **Some categories are often mislabeled.** Sections about model welfare are mostly missed, and some cybersecurity
-  tests get the wrong cyber category.
+  themselves. A full hand check across all 24 categories is still open.
+- **Some categories are often mislabeled.** Sections about model welfare are mostly missed, some cybersecurity
+  tests get the wrong cyber category, and "unequal performance across groups" is given to many passages that are
+  about something else. In a sample of 25 of its 81 company passages, reviewed with an AI assistant, 5 fit.
 - **Conflicting numbers aren't extracted yet.** Sometimes a company and an evaluator give different numbers for
-  the same thing. We plan to pull these out and keep both.
+  the same thing. We keep both passages, but don't pull out the numbers.
 - **"Not found" only means not in the public report.** It does not mean the company didn't test for that risk.
 
 ## Code layout

@@ -19,7 +19,7 @@
   <h1>What do AI labs actually report about AI risk?</h1>
   <p class="lede">When a company releases a major AI model, it usually publishes a long safety report. Every company
   writes these differently, so they are hard to compare. We split <span data-stat="documents">34</span> reports into
-  <span data-stat="passages">3,271</span> passages, sorted each one into the 24 risk categories of the
+  <span data-stat="passages">6,934</span> passages, sorted each one into the 24 risk categories of the
   <a href="https://airisk.mit.edu/">MIT AI Risk Repository</a>, and linked every report to its model in
   <a href="https://epoch.ai/data/ai-models">Epoch AI's model database</a>.</p>
   <nav class="jump" aria-label="On this page">
@@ -125,8 +125,8 @@
     <table class="sources">
       <thead><tr><th scope="col">Source</th><th scope="col">What it adds</th></tr></thead>
       <tbody>
-        <tr><td><span data-stat="lab_docs">13</span> company safety reports from Anthropic, OpenAI, Google DeepMind, Meta and Moonshot</td><td>The text we label and search</td></tr>
-        <tr><td><span data-stat="evaluator_docs">9</span> independent evaluator reports from METR, US CAISI and an outside Kimi K2.5 evaluation</td><td>An outside view of the same models</td></tr>
+        <tr><td><span data-stat="lab_docs">25</span> company safety reports from Anthropic, OpenAI, Google DeepMind, Meta and Moonshot</td><td>The text we label and search</td></tr>
+        <tr><td><span data-stat="evaluator_docs">9</span> independent evaluator reports from METR, UK AISI, US CAISI and an outside Kimi K2.5 evaluation</td><td>An outside view of the same models</td></tr>
         <tr><td>MIT AI Risk Repository, version 4</td><td>24 risk categories and 1,507 labeled example risks</td></tr>
         <tr><td>Epoch AI model data and Capabilities Index</td><td>Release date, open or closed weights, capability score</td></tr>
       </tbody>
@@ -144,7 +144,7 @@
       <li>Labels are automatic. On MIT's own examples the combined labeler gets about 59% exactly right across 24 categories, so some passages land in the wrong category. Model welfare sections are often missed.</li>
       <li>Coverage means what appears in the public document. Some reports point to other documents instead of repeating them; Gemini 3.1 Pro's card mostly refers back to Gemini 3 Pro's.</li>
       <li>Longer reports have more chances to mention each risk. Compare the report lengths in the list above before you read a sparse column as a lack of care.</li>
-      <li><span data-stat="models">12</span> company models and <span data-stat="evaluator_docs">9</span> evaluator reports is a small sample, so trends over time are suggestive, not conclusive.</li>
+      <li><span data-stat="models">23</span> company models and <span data-stat="evaluator_docs">9</span> evaluator reports is a small sample, so trends over time are suggestive, not conclusive.</li>
       <li>The short summaries in the grid are written by a language model from the passages we labeled, then checked against those passages by a second pass. They can still miss context, so follow the page links before you rely on one.</li>
       <li>Search ranks passages by meaning, with a small bonus for matching words. Rare topics can rank low, and a report can use other words for the same idea.</li>
       <li>The incident list is a selection of well-documented public cases, not a complete record.</li>
