@@ -1,0 +1,28 @@
+name: Check for new safety reports
+on:
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths: ['watch/**', '.github/workflows/watch.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 watch/test_check.py
+      - run: python3 watch/check.py
+  daily:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 watch/check.py --post
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
